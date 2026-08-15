@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igogo5yo.github.io/color-maths-web/sitemap.xml
